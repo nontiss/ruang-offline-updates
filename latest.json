@@ -1,8 +1,8 @@
 {
-  "version": "1.0.20",
-  "versionCode": 21,
+  "version": "1.0.21",
+  "versionCode": 22,
   "packageName": "com.ruangoffline.player",
-  "apkUrl": "https://github.com/nontiss/ruang-offline-updates/releases/download/v1.0.20/Flots.apk",
-  "sha256": "0c3c4bf25c09a49f6ddec0a96ef8d93f66d17b0b277dd0c86eb52bdad44c5e2c",
-  "notes": "Flots 1.0.20: alur masuk tiga tahap seperti APK sebelumnya, semuanya dicek di server; tempat Disukai buat lagu yang di-love; catatan dan lainnya permanen lewat folder pilihan."
+  "apkUrl": "https://github.com/nontiss/ruang-offline-updates/releases/download/v1.0.21/Flots.apk",
+  "sha256": "74591c1b51d4a6b5b7a8b63a89af30a45a6619a061b9e24f1319be999b18f91e",
+  "notes": "Flots 1.0.21: update bisa ditinggal \u2014 unduhan berjalan di latar walau app dikunci atau ditutup, pemasangan kebuka sendiri saat balik ke app setelah terverifikasi. Musik, catatan, dan file tersimpan tetap sama."
 }
