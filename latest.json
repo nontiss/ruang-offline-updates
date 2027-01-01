@@ -1,0 +1,8 @@
+{
+  "version": "1.0.17",
+  "versionCode": 18,
+  "packageName": "com.ruangoffline.player",
+  "apkUrl": "https://github.com/nontiss/ruang-offline-updates/releases/download/v1.0.17/Flots.apk",
+  "sha256": "b99a17bfdbd08e56e301f5271004aef8d71aaa8f6cba01ca918bf55cbd160a73",
+  "notes": "Flots 1.0.17: updater sekarang dari channel nontiss, halaman Update satu layar penuh dengan tombol X tetap sama."
+}
