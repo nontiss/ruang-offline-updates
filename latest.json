@@ -1,8 +1,8 @@
 {
-  "version": "1.0.19",
-  "versionCode": 20,
+  "version": "1.0.20",
+  "versionCode": 21,
   "packageName": "com.ruangoffline.player",
-  "apkUrl": "https://github.com/nontiss/ruang-offline-updates/releases/download/v1.0.19/Flots.apk",
-  "sha256": "0fcac19b0cd2c3eb8113f33fcd7774adae30b80229404831e9ae0198e88eb1c9",
-  "notes": "Flots 1.0.19: tombol Update sekarang langsung membaca versi terbaru begitu rilis terbit; tampilan sebelum masuk disesuaikan."
+  "apkUrl": "https://github.com/nontiss/ruang-offline-updates/releases/download/v1.0.20/Flots.apk",
+  "sha256": "0c3c4bf25c09a49f6ddec0a96ef8d93f66d17b0b277dd0c86eb52bdad44c5e2c",
+  "notes": "Flots 1.0.20: alur masuk tiga tahap seperti APK sebelumnya, semuanya dicek di server; tempat Disukai buat lagu yang di-love; catatan dan lainnya permanen lewat folder pilihan."
 }
