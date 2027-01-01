@@ -1,8 +1,8 @@
 {
-  "version": "1.0.18",
-  "versionCode": 19,
+  "version": "1.0.19",
+  "versionCode": 20,
   "packageName": "com.ruangoffline.player",
-  "apkUrl": "https://github.com/nontiss/ruang-offline-updates/releases/download/v1.0.18/Flots.apk",
-  "sha256": "372bb666829d604580fc5f2b3265db30d7e0bcdb6af24762370b00b86a85ce03",
-  "notes": "Flots 1.0.18: Drama satu scroll penuh sampai bawah (panel bawah tidak lagi kepotong navigasi); kunci app pakai Password APK terpisah dari password server drama; tarikan otomatis cuma ke penyimpanan HP, galeri hanya lewat tombol Unduh dengan konfirmasi dua kali."
+  "apkUrl": "https://github.com/nontiss/ruang-offline-updates/releases/download/v1.0.19/Flots.apk",
+  "sha256": "0fcac19b0cd2c3eb8113f33fcd7774adae30b80229404831e9ae0198e88eb1c9",
+  "notes": "Flots 1.0.19: tombol Update sekarang langsung membaca versi terbaru begitu rilis terbit; tampilan sebelum masuk disesuaikan."
 }
