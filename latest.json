@@ -1,8 +1,8 @@
 {
-  "version": "1.0.21",
-  "versionCode": 22,
+  "version": "1.0.22",
+  "versionCode": 23,
   "packageName": "com.ruangoffline.player",
-  "apkUrl": "https://github.com/nontiss/ruang-offline-updates/releases/download/v1.0.21/Flots.apk",
-  "sha256": "74591c1b51d4a6b5b7a8b63a89af30a45a6619a061b9e24f1319be999b18f91e",
-  "notes": "Flots 1.0.21: update bisa ditinggal \u2014 unduhan berjalan di latar walau app dikunci atau ditutup, pemasangan kebuka sendiri saat balik ke app setelah terverifikasi. Musik, catatan, dan file tersimpan tetap sama."
+  "apkUrl": "https://github.com/nontiss/ruang-offline-updates/releases/download/v1.0.22/Flots.apk",
+  "sha256": "e1f562827b7c495f1810536bbd28cca0bbb283996a6fc232548840ede443c098",
+  "notes": "Flots 1.0.22: cek password dibuat cepat dan sekali jalan — tidak menggantung lama, tidak mengulang cek yang sudah benar, dan password pertama yang sudah lolos tetap tercatat jadi lanjut ke password kedua tanpa balik lagi. Pengecekan update baru juga lebih cepat."
 }
